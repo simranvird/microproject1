@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Classic Leather Wallet", "price": 29.99, "category": "Accessories", "stock": 12 },
+  { "id": 2, "name": "Canvas Backpack", "price": 49.50, "category": "Bags", "stock": 8 },
+  { "id": 3, "name": "Stainless Travel Mug", "price": 15.00, "category": "Kitchen", "stock": 25 },
+  { "id": 4, "name": "Wireless Earbuds", "price": 79.99, "category": "Electronics", "stock": 5 },
+  { "id": 5, "name": "Notebook — Lined", "price": 6.75, "category": "Stationery", "stock": 40 },
+  { "id": 6, "name": "LED Desk Lamp", "price": 34.20, "category": "Home", "stock": 10 }
+]

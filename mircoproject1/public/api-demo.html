@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>API Demo — MicroProject</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-flex">
+      <h1 class="brand">MicroProject Demo</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="api-demo.html" class="active">API Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-section small-hero">
+    <div class="container">
+      <h2>API Demo</h2>
+      <p class="subtitle">Click the button below to load items dynamically from the Express API</p>
+    </div>
+  </section>
+
+  <main class="container api-section">
+    
+    <div class="api-controls">
+      <button id="loadData" class="primary-btn">Fetch Items</button>
+    </div>
+
+    <section id="itemsGrid" class="items-grid" aria-live="polite">
+      <!-- Items will render here dynamically -->
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 MicroProject — Your Name</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

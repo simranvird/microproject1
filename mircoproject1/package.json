@@ -1,0 +1,24 @@
+const express = require("express");
+const path = require("path");
+const app = express();
+
+// Load JSON data (ensure this path matches your project structure)
+const items = require("./data/items.json");
+
+// Serve static files from /public
+app.use(express.static(path.join(__dirname, "public")));
+
+// API endpoint to send JSON data
+app.get("/api/items", (req, res) => {
+  res.json(items);
+});
+
+// Optional health route
+app.get("/health", (req, res) => {
+  res.json({ status: "ok" });
+});
+
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+  console.log(`Server running on http://localhost:${PORT}`);
+});
